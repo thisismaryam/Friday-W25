@@ -17,3 +17,5 @@ Add a short documentation clarification: shell-style `source` is not supported; 
 
 ## Done line
 A maintainer can check that the docs explicitly answer the `source` question and point to the supported multi-file pattern.
+
+- **Status:** Upstream PR #779 is now open and linked in UPSTREAM.md
